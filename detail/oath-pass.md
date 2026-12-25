@@ -21,7 +21,7 @@
 ## Teknik Görüş
 
 - Boyut bir tık fazla geldi; içeriklerin bir kısmı kurulumdan sonra indirilip uygulama küçültülebilir.
-- Ana sayfada kayboluyorum; dil değiştirmek için aynı yere geri dönmek yerine bunu ayarlara al.
+- Ana sayfada kayboluyorum; İspanyolcaya geçince İngilizceye dönmek için aynı yere geri gelmem gerekiyor. Dil zaten ayarlarda var, orada kalması yeterli.
 - Konuşma hızını ilk mülakatta sor, kullanıcı kendine uygun olanı seçsin.
 - Mülakat tarihini aldıysan takvime ekleme ve günlük hatırlatma sun.
 - Sesli değerlendirme akışını videoda yeterince deneyemedim, o konuda yorum yapmıyorum.

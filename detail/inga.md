@@ -25,4 +25,4 @@
 - Onboarding sayfaları kaydırılmıyor (swipe yok) ve yukarı aşağı kayma var.
 - Hafta alanına 55 yazınca uyarı vermeden ilerlemedi; geçerli aralığı söyle.
 - "Sorunu yaz" alanına basınca ekran komple kayıyor ve akış kayboluyor.
-- "Rızamı geri çek" butonu tek dokunuşta başa atıyor; önce onay sor. Rıza metinleri de daha toplu ve sade olmalı.
+- "Rızamı geri çek" dedikten sonra uygulama başa dönüyor, onay verince kaldığım yere geliyorum; bu akış daha anlaşılır olmalı. Rıza metinleri de daha toplu ve sade olabilir.
