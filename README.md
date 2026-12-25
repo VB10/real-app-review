@@ -49,6 +49,7 @@ Uygulamanın pro/premium özelliklerini değil, senin emeğini ve herkese açık
 | Real App Review #2 | FreeriderX, Takasla, CalorieFit, Fatura 360, Bildiriyo |
 | Real App Review #3 | KYK Yurt Menü, Zarsız Tavla, Linker, LangueEdu, Sezle, Natural Gas Calculator |
 | Real App Review #4 | Minik Mucit, Sakinah, Atanmatik, Mola, Libroniq |
+| Real App Review #5 | Su Tetrisi '96, Oath Pass, Forma, Kelime 2048, PetMatch, INGA |
 
 ## Uygulamalar
 
@@ -91,6 +92,12 @@ Uygulamanın pro/premium özelliklerini değil, senin emeğini ve herkese açık
 - [Atanmatik](detail/atanmatik.md)
 - [Mola : Offline Games](detail/mola-offline-games.md)
 - [Libroniq](detail/libroniq.md)
+- [Su Tetrisi '96](detail/su-tetrisi-96.md)
+- [Oath Pass](detail/oath-pass.md)
+- [Forma](detail/forma.md)
+- [Kelime 2048](detail/kelime-2048.md)
+- [PetMatch](detail/petmatch.md)
+- [INGA](detail/inga.md)
 
 ## Katkıda Bulunmak
 
